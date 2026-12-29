@@ -1,0 +1,14 @@
+{
+ "appId": "com.irahn.app",
+ "appName": "Irahn",
+ "webDir": "www",
+ "plugins": {
+  "LocalNotifications": {
+   "smallIcon": "ic_stat_irahn",
+   "iconColor": "#4f7cff"
+  }
+ },
+ "server": {
+  "androidScheme": "https"
+ }
+}
